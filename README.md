@@ -50,3 +50,7 @@ macOS/build-host.sh
 - [Claude Code Remote Control](https://code.claude.com/docs/en/remote-control)
 
 Die dokumentierten Micro-Standardaktionen und Hardwareeigenschaften sind die Referenz; dynamische Desktop-Menüs ergänzen den Katalog, ersetzen aber keinen Nachweis vollständiger Semantik.
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die [MIT-Lizenz](LICENSE).
